@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description" content="Every dream begins with a little hope. Reaching your star." />
+
+    <title>Reaching Your Star ✦</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/shared.css" />
+    <link rel="stylesheet" href="css/scene05.css" />
+  </head>
+
+  <body class="is-dark">
+    <main class="journey" data-chapter="5">
+      <section id="scene05" class="scene05" aria-label="Reaching Your Star">
+        <!-- Background -->
+        <div class="scene05-background">
+          <img id="starBackground" src="assets/scene05/star-background.png" alt="" draggable="false" />
+
+          <!-- Star glow overlay -->
+          <div id="starGlow" aria-hidden="true"></div>
+        </div>
+
+        <!-- Camera / Animation Layer -->
+        <div id="sceneCamera" class="scene-camera">
+          <!-- Reaching Hand -->
+          <img id="reachingHand" src="assets/scene05/reaching-hand.png" alt="" draggable="false" />
+          <!-- Teacher Illustration -->
+          <img id="teacherIllustration" src="assets/scene05/teacher-classroom.png" alt="A young teacher helping her students learn" draggable="false" />
+        </div>
+
+        <!-- Intro Text -->
+        <div id="dreamIntro" class="scene05-intro">
+          <p>Setiap mimpi berawal dari sebuah harapan kecil...</p>
+        </div>
+
+        <!-- Reaching Text -->
+        <div id="reachingText" class="scene05-text">
+          <p>Raihlah bintangmu, sejauh apa pun jaraknya.</p>
+        </div>
+
+        <!-- Final Message Overlay -->
+        <div id="finalMessage" class="scene05-message" aria-live="polite">
+          <div class="message-content">
+            <p>Mungkin hari ini kamu sedang mengejar sebuah bintang. Namun, suatu hari nanti, kamulah yang akan menjadi cahaya bagi banyak bintang kecil lainnya.</p>
+
+            <p>Whatever the journey brings, I'll always be cheering for you.</p>
+
+            <button id="continueJourney" type="button" class="scene05-button">Continue our journey</button>
+          </div>
+        </div>
+
+        <!-- Interaction Hint -->
+        <p id="interactionHint" class="interaction-hint">Tap anywhere to continue</p>
+      </section>
+    </main>
+
+    <!-- Shared Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/shared.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+
+    <!-- Scene 05 -->
+    <script src="js/scene05.js"></script>
+  </body>
+</html>

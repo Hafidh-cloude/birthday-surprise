@@ -1,70 +1,85 @@
 const BirthdayConfig = {
   // Global Settings
-  birthdayPersonName: "Princess",
-  musicUrl: "0628.MP3", // Custom soundtrack file
-  voiceNoteUrl: "", // Optional voice note audio file path (e.g. "assets/audio/voice.mp3")
+  birthdayPersonName: 'Princess',
+  musicUrl: 'Perahu Kertas.mp3', // Custom soundtrack file
+  voiceNoteUrl: '', // Optional voice note audio file path (e.g. "assets/audio/voice.mp3")
 
   // Chapter 2 - Memory Hunt Settings
   correctGiftIndex: 2, // 0-4 index of correct box
-  wrongGiftMessages: [
-    "Not this one",
-    "Try again princess",
-    "Almost there",
-    "Keep looking"
-  ],
+  wrongGiftMessages: ['Hmm, kayaknya bukan yang ini deh.', 'Hehe, masih belum ketemu. Coba lagi, yuk!', 'Eits, kejutanmu masih sembunyi.', 'Jangan menyerah dulu, masih ada hadiah lain!'],
 
   // Chapter 3 - Our Story Timeline Settings
   storyTimeline: [
     {
-      title: "✨ The first conversation",
-      text: "The beginning was simple, but somehow it stayed. One message, one smile, one tiny moment that became special.",
-      photo: "story/story_1.jpg"
+      title: '✨ Just Friends?',
+      text: 'Masih inget emoticon ini? Dulu nggak tahu bakal sejauh apa, eh ternyata masih lanjut sampai sekarang',
+      photo: 'story/emotblink.jpg',
     },
     {
-      title: "🌸 The first laugh",
-      text: "That one memory that still makes me laugh whenever I think about it. Some joy does not expire.",
-      photo: "story/story_2.jpg"
+      title: '🌸 A Little Surprise',
+      text: 'Pertama kalinya aku bawakan kamu bunga. Semoga bukan yang terakhir, ya. Sampai ketemu di sempro S2!',
+      photo: 'story/bungasempro.jpeg',
     },
     {
-      title: "📸 Favorite memory",
-      text: "A little frame of time I would keep forever. A moment frozen in time that makes me smile every single time.",
-      photo: "story/story_3.jpg"
+      title: '🎓 One Proud Moment',
+      text: 'Semua usaha, waktu, dan perjuanganmu selama ini akhirnya terbayar. Bangga rasanya bisa menyaksikan pencapaianmu.',
+      photo: 'story/koran.jpeg',
     },
     {
-      title: "😂 The funniest moment",
-      text: "The absolute funniest thing we shared. Let's keep making goofy memories together.",
-      photo: "story/story_4.jpg"
+      title: '💐 Made With Love',
+      text: 'Kali ini aku yang dapat bunga. Bunganya cantik, apalagi yang membuatnya. Hehehe.',
+      photo: 'story/mysidang.jpeg',
     },
     {
-      title: "❤️ A day I'll never forget",
-      text: "The kind of memory that feels soft in the heart, like it was made to be remembered on difficult days.",
-      photo: "story/story_5.jpg"
+      title: '🍜 Our Little Rituals',
+      text: 'Kalau ketemu, agenda pertama biasanya bukan ke mana, tapi makan apa.',
+      photo: 'story/makan.jpeg',
     },
     {
-      title: "🌙 Today",
-      text: "Today is about you. Your heart, your smile, your presence, and the quiet light you bring into this world.",
-      photo: "story/story_6.jpg"
-    }
+      title: '💬 Just Another Car Talk',
+      text: 'Makan selesai, obrolan malah baru mulai.',
+      photo: 'story/chill.jpeg',
+    },
   ],
 
   // Chapter 4 - Birthday Letter Settings
-  letterText: "Happy birthday, my love. I hope this little surprise feels like a warm hug through the screen. You make ordinary days softer, small moments brighter, and life feel a little more magical. I wanted you to have something that was not rushed, not random, and not just another birthday wish. Something made only for you. Today, I hope you feel deeply loved, gently celebrated, and reminded that your existence matters more than words can fully hold.",
-  letterSignature: "With all my heart",
+  letterText: `Ada hal yang menarik dari berjalannya sebuah cerita... 
+
+Kita tidak pernah benar-benar mengetahui bagaimana akhir dari cerita itu, ketika masih berada di tengah-tengahnya. Kita hanya membaca apa yang telah tertulis, menafsirkan apa yang sedang berlangsung, lalu membiarkan halaman berikutnya tetap menjadi rahasia.
+
+  Mungkin kehidupan memang bekerja dengan cara yang serupa.
+
+Selama tujuh tahun ini, aku telah menyaksikan beberapa bagian dari ceritamu. Ada begitu banyak hal yang telah kamu lalui, beberapa di antaranya kita lewati bersama. Sebagian dipenuhi hal-hal menyenangkan, sebagian lainnya menyimpan cerita yang tidak selalu mudah untuk dikenang. 
+
+Aku juga menyaksikan bagaimana beberapa halaman dalam hidupmu perlahan berganti. Dari berbagai hal yang dahulu masih kamu cari, hingga langkah-langkah yang sekarang sedang kamu perjuangkan. Ada tanggung jawab yang terus bertambah, ada cita-cita yang membutuhkan kesabaran, dan ada banyak hal yang harus kamu rangkai di antara kesibukanmu. 
+
+Di antara lembar-lembar perkuliahan S2 yang harus kamu selesaikan, masih ada waktu yang kamu sisihkan untuk berbagi ilmu melalui mengajar. Seolah ada dua perjalanan yang kamu rawat bersamaan, masing-masing dengan tuntutan dan ceritanya sendiri.
+
+Mungkin tidak semua bagian dari perjalanan itu terlihat oleh orang lain. Sebab sebuah cerita tidak hanya terdiri dari peristiwa-peristiwa besar yang mudah diingat. Ada banyak hal yang justru tersembunyi di antara barisnya, mulai dari hari-hari panjang, keputusan-keputusan kecil, kelelahan yang tidak sempat diceritakan, hingga usaha untuk tetap melangkah ketika keadaan tidak sepenuhnya mudah.
+
+  Dan aku rasa, bagian-bagian seperti itulah yang membuat sebuah perjalanan memiliki arti.
+
+Di usiamu yang ke-23 ini, aku tidak ingin menitipkan terlalu banyak tuntutan kepada halaman-halaman berikutnya. Tidak semua bab harus menjadi cerita tentang pencapaian, tidak setiap alinea harus berisi kemajuan, dan tidak semua bagian perlu memiliki akhir yang sempurna.
+
+Jika suatu saat ada halaman yang terasa berat untuk dibaca, semoga kamu tidak terlalu keras kepada dirimu sendiri. Tidak apa-apa mengambil jeda, mengubah arah, atau bahkan menulis ulang sesuatu yang ternyata tidak berjalan sebagaimana mestinya. 
+
+Sebab hidup bukan perlombaan untuk menyelesaikan cerita paling cepat, melainkan perjalanan untuk menemukan hikmah dari setiap bagian yang kita jalani.
+
+Untuk segala hal yang sedang kamu usahakan, semoga kelak kamu dapat membacanya kembali dengan perasaan bangga. Semoga ada banyak kesempatan yang mempertemukanmu dengan hal-hal baik, dan semoga di tengah kesibukan mengejar apa yang kamu cita-citakan, kamu tetap memiliki ruang untuk menikmati kehidupan yang sedang berlangsung.
+
+  Lalu, tentang cerita kita...
+
+Aku tidak tahu berapa banyak halaman lagi yang akan kita lalui, atau seperti apa kisah yang menunggu di bagian berikutnya. Barangkali akan ada cerita-cerita baru, tempat-tempat yang belum pernah kita kunjungi, pengalaman yang belum pernah kita bayangkan, juga beberapa bagian yang kembali mengajarkan kita tentang banyak hal.
+
+Namun, aku suka membayangkan bahwa di antara sekian banyak cerita yang masih menunggu untuk ditulis, kita masih mendapat kesempatan untuk tumbuh, saling mengenal dalam versi yang berbeda, dan menyaksikan bagaimana masing-masing dari kita sampai pada hal-hal yang selama ini diusahakan.
+
+  Selamat ulang tahun, Desi.
+
+Satu bab telah sampai pada akhirnya, sementara bab yang lain perlahan mulai terbuka. Semoga Allah senantiasa menyertai setiap langkahmu, melapangkan jalan bagi segala yang sedang kamu usahakan, dan menghadirkan kebaikan di setiap perjalananmu.`,
+  letterSignature: 'With all my heart',
 
   // Chapter 5 - Surprise Box Settings
-  floatingMemories: [
-    { caption: "Your smile ✨", photo: "surprise/your_smile.jpg" },
-    { caption: "That day 📸", photo: "surprise/that_day.jpg" },
-    { caption: "Us ❤️", photo: "surprise/us.jpg" },
-    { caption: "Always 🌙", photo: "surprise/always.jpg" }
-  ],
 
   // Chapter 6 - Ending Text Sequence
-  endingLines: [
-    "One last thing...",
-    "Thank you for existing.",
-    "Happy Birthday ❤️",
-    "The gift was never this website...",
-    "It was the smile I hoped it would bring to you."
-  ]
+  endingLines: ['Sebelum kita sampai di akhir...', 'Semoga ada kebahagiaan yang bisa kamu bawa dari sini', 'Simpan senyuman manismu itu, ya.'],
 };

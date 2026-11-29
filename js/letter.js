@@ -1,92 +1,85 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const paperCard = document.querySelector(".paper-card");
-  const typedLetter = document.getElementById("typedLetter");
-  const letterSignature = document.querySelector(".letter-signature");
-  const surpriseButton = document.getElementById("surpriseButton");
+document.addEventListener('DOMContentLoaded', () => {
+  const paperCard = document.querySelector('.paper-card');
+  const typedLetter = document.getElementById('typedLetter');
+  const letterSignature = document.querySelector('.letter-signature');
+  const surpriseButton = document.getElementById('surpriseButton');
 
   if (!typedLetter) return;
 
-  const letterText = (typeof BirthdayConfig !== "undefined" && BirthdayConfig.letterText)
-    ? BirthdayConfig.letterText
-    : "Happy birthday...";
+  const letterText = typeof BirthdayConfig !== 'undefined' && BirthdayConfig.letterText ? BirthdayConfig.letterText : 'Happy birthday...';
 
-  const signatureText = (typeof BirthdayConfig !== "undefined" && BirthdayConfig.letterSignature)
-    ? BirthdayConfig.letterSignature
-    : "With all my heart";
+  const signatureText = typeof BirthdayConfig !== 'undefined' && BirthdayConfig.letterSignature ? BirthdayConfig.letterSignature : 'With all my heart';
 
-  // 1. Reveal Paper Card initially
+  // 1. Reveal Paper Card
   setTimeout(() => {
     if (paperCard) {
-      paperCard.classList.add("is-visible");
-      // Start typing after card arrives
+      paperCard.classList.add('is-visible');
       setTimeout(startTypewriter, 800);
+    } else {
+      startTypewriter();
     }
-  }, 300);
+  }, 400);
+
+  // 2. Typewriter Animation
 
   function startTypewriter() {
-    let index = 0;
-    let lastScrollHeight = document.documentElement.scrollHeight;
-    
-    // Smooth scroll typing context on mobile if page layout expands
-    const autoScroll = () => {
-      const currentHeight = document.documentElement.scrollHeight;
-      if (currentHeight > lastScrollHeight) {
-        window.scrollTo({
-          top: currentHeight,
-          behavior: "smooth"
-        });
-        lastScrollHeight = currentHeight;
-      }
-    };
+    // Split text into paragraphs, preserving paragraph structure
+    const paragraphs = letterText
+      .split(/\n\s*\n/)
+      .map((paragraph) => paragraph.trim())
+      .filter((paragraph) => paragraph.length > 0);
 
-    const type = () => {
-      typedLetter.textContent = letterText.slice(0, index);
-      index += 1;
+    let paragraphIndex = 0;
 
-      if (index <= letterText.length) {
-        const delay = letterText[index - 1] === "." || letterText[index - 1] === "," ? 150 : (30 + Math.random() * 25);
-        
-        if (index % 6 === 0 && window.innerHeight < 780) {
-          autoScroll();
-        }
+    // Prepare letter container
+    typedLetter.textContent = '';
 
-        setTimeout(type, delay);
+    const showParagraph = () => {
+      if (paragraphIndex < paragraphs.length) {
+        // Create paragraph element
+        const paragraph = document.createElement('p');
+        paragraph.textContent = paragraphs[paragraphIndex];
+
+        // Add paragraph to letter
+        typedLetter.appendChild(paragraph);
+
+        paragraphIndex++;
+
+        // Pause before showing next paragraph
+        setTimeout(showParagraph, 1200);
       } else {
         // Typing finished
-        typedLetter.classList.add("typing-done");
+        typedLetter.classList.add('typing-done');
         revealSignatureAndButton();
       }
     };
 
-    type();
+    // Start animation
+    showParagraph();
   }
+
+  // 3. Reveal Signature and Surprise Button
 
   function revealSignatureAndButton() {
     if (letterSignature) {
       letterSignature.textContent = signatureText;
-      letterSignature.classList.add("is-visible");
+      letterSignature.classList.add('is-visible');
     }
 
     setTimeout(() => {
       if (surpriseButton) {
-        surpriseButton.classList.add("is-visible");
-        
-        // Smooth scroll to make sure button is visible on mobile
-        window.scrollTo({
-          top: document.documentElement.scrollHeight,
-          behavior: "smooth"
-        });
+        surpriseButton.classList.add('is-visible');
       }
     }, 800);
   }
 
-  // Handle transition to next page
+  // 4. Handle Transition to Next Page
   if (surpriseButton) {
-    surpriseButton.addEventListener("click", () => {
-      if (typeof navigateWithTransition === "function") {
-        navigateWithTransition("surprise.html");
+    surpriseButton.addEventListener('click', () => {
+      if (typeof navigateWithTransition === 'function') {
+        navigateWithTransition('scene05.html');
       } else {
-        window.location.href = "surprise.html";
+        window.location.href = 'scene05.html';
       }
     });
   }
